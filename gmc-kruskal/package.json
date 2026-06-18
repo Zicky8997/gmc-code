@@ -1,0 +1,10 @@
+{
+  "name": "gmc-kruskal",
+  "version": "1.0.0",
+  "description": "Minimum Spanning Tree demo using Kruskal's algorithm",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
